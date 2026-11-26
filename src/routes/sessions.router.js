@@ -11,6 +11,7 @@ router.post("/login", passport.authenticate("login", { session: false }), loginC
 
 router.get("/current", authMiddleware, currentController);
 
+router.post("/logout", logoutController);
 router.delete("/logout", logoutController);
 
 export default router;
